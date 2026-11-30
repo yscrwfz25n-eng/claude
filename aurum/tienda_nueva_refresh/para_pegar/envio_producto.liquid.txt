@@ -1,0 +1,24 @@
+<div class="av-ship">
+  <div class="av-ship__row">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h11v9H3zM14 9h4l3 3v3h-7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="7" cy="17.5" r="1.8" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17" cy="17.5" r="1.8" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+    <span><b>Envío gratis a sucursal Andreani</b> desde $34.999</span>
+  </div>
+  <div class="av-ship__row">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-6 8 6v8H4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M10 19v-5h4v5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+    <span><b>Envío gratis a domicilio</b> desde $49.999</span>
+  </div>
+  <div class="av-ship__row">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 8v4l3 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    <span>Llega en <b>3 a 7 días hábiles</b> · Motomensajería en CABA</span>
+  </div>
+  <div class="av-ship__row">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 10h18" stroke="currentColor" stroke-width="1.6"/></svg>
+    <span><b>10% OFF</b> pagando por transferencia</span>
+  </div>
+</div>
+<style>
+  .av-ship{margin:14px 0 6px;padding:14px 16px;border-radius:14px;background:#FCE4E3;color:#3B0408;display:grid;gap:10px;font-size:14px;line-height:1.35}
+  .av-ship__row{display:flex;align-items:center;gap:10px}
+  .av-ship__row svg{width:22px;height:22px;flex:none}
+  .av-ship b{font-weight:700}
+</style>

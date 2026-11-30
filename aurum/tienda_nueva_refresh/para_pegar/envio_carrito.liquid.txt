@@ -1,0 +1,29 @@
+{%- assign av_suc = 3499900 -%}
+{%- assign av_dom = 4999900 -%}
+{%- assign av_total = cart.total_price -%}
+{%- assign av_pct = av_total | times: 100 | divided_by: av_dom -%}
+{%- if av_pct > 100 -%}{%- assign av_pct = 100 -%}{%- endif -%}
+{%- if cart.item_count > 0 -%}
+<div class="av-cartship page-width">
+  <p>
+    {%- if av_total < av_suc -%}
+      Te faltan <b>{{ av_suc | minus: av_total | money_without_trailing_zeros }}</b> para tener <b>envío gratis a sucursal</b> 🚚
+    {%- elsif av_total < av_dom -%}
+      ¡Ya tenés <b>envío gratis a sucursal</b>! Te faltan <b>{{ av_dom | minus: av_total | money_without_trailing_zeros }}</b> para el <b>envío gratis a domicilio</b> 🏠
+    {%- else -%}
+      ¡Tenés <b>envío gratis a domicilio</b>! 🎉
+    {%- endif -%}
+  </p>
+  <div class="av-cartship__bar"><i style="width:{{ av_pct }}%"></i><span style="left:70%" title="Sucursal"></span></div>
+  <small>Llega en 3 a 7 días hábiles · 10% OFF pagando por transferencia</small>
+</div>
+<style>
+  .av-cartship{margin:18px auto;padding:16px 18px;border-radius:14px;background:#FCE4E3;color:#3B0408;font-size:15px;line-height:1.4}
+  .av-cartship p{margin:0 0 10px}
+  .av-cartship b{font-weight:700}
+  .av-cartship__bar{position:relative;height:8px;border-radius:999px;background:#F3B9BC;overflow:visible}
+  .av-cartship__bar i{display:block;height:100%;border-radius:999px;background:#3B0408;transition:width .3s}
+  .av-cartship__bar span{position:absolute;top:-3px;width:3px;height:14px;border-radius:2px;background:#8E1B26}
+  .av-cartship small{display:block;margin-top:10px;font-size:13px;opacity:.8}
+</style>
+{%- endif -%}
