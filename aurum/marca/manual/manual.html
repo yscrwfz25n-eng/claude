@@ -1,0 +1,265 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:IT;src:url(../fonts/it800.woff);font-weight:800}
+@font-face{font-family:IT;src:url(../fonts/it700.woff);font-weight:700}
+@font-face{font-family:IT;src:url(../fonts/it600.woff);font-weight:600}
+@font-face{font-family:IT;src:url(../fonts/it500.woff);font-weight:500}
+@page{size:297mm 210mm;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;background:#fff}
+:root{--w:#3B0408;--w2:#5A0B12;--r:#8E1B26;--p:#F9D4D3;--pm:#F3B9BC;--pl:#FCE4E3;--px:"Pixelify Sans",monospace;--M:"/home/user/claude/aurum/marca"}
+.pg{width:297mm;height:210mm;position:relative;overflow:hidden;font-family:IT,sans-serif;color:var(--w);background:var(--pl);page-break-after:always;break-after:page;padding:16mm 18mm}
+.pg:last-child{page-break-after:auto;break-after:auto}
+.num{position:absolute;left:18mm;bottom:9mm;font:600 9pt IT;letter-spacing:.14em;text-transform:uppercase;opacity:.55}
+.brand{position:absolute;right:18mm;bottom:8mm;width:20mm;opacity:.8}
+.eb{font:700 9.5pt IT;letter-spacing:.2em;text-transform:uppercase;opacity:.65}
+h2{font:800 40pt/.95 IT;letter-spacing:-.05em;margin:2mm 0 10mm}
+h3{font:800 14pt/1.1 IT;letter-spacing:-.02em;margin:0 0 2mm}
+p{font:500 12.5pt/1.5 IT;margin:0 0 3.5mm}
+.small{font:500 10pt/1.45 IT;opacity:.75}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10mm}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:7mm}
+.card{background:#fff;border-radius:5mm;padding:9mm}
+.dark{background:var(--w);color:var(--p)}
+/* portada */
+.cover{background:var(--w);color:var(--p);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.cover img{width:120mm}
+.cover .t{margin-top:14mm;font:700 13pt IT;letter-spacing:.3em;text-transform:uppercase}
+.cover .y{margin-top:3mm;font:500 10pt IT;letter-spacing:.2em;opacity:.7}
+/* logo */
+.logobox{border-radius:5mm;height:100mm;display:grid;place-items:center;position:relative}
+.logobox img{width:70%}
+.clear{position:relative;display:inline-block;padding:9mm;border:.4mm dashed var(--r)}
+.clear img{display:block;width:80mm}
+.clear i{position:absolute;font:700 8pt IT;color:var(--r)}
+.wrong{display:grid;grid-template-columns:repeat(4,1fr);gap:5mm;margin-top:6mm}
+.wrong div{height:30mm;border-radius:4mm;display:grid;place-items:center;position:relative;overflow:hidden}
+.wrong img{width:72%}
+.wrong span{position:absolute;bottom:2mm;left:0;right:0;text-align:center;font:600 7.5pt IT;color:var(--w)}
+.wrong div::after{content:"✕";position:absolute;top:1.5mm;right:3mm;font:800 12pt IT;color:#C0262D}
+/* colores */
+.sw{border-radius:5mm;overflow:hidden;background:#fff}
+.sw .c{height:46mm}
+.sw .d{padding:4mm 5mm}
+.sw b{display:block;font:800 12pt IT;margin-bottom:1mm}
+.sw code{font:500 9pt ui-monospace,Menlo,monospace;display:block;line-height:1.5;opacity:.8}
+.bar{display:flex;height:9mm;border-radius:3mm;overflow:hidden;margin-top:7mm}
+/* tipografia */
+.type .big{font:800 54pt/.9 IT;letter-spacing:-.05em}
+.type .px{font:700 40pt/1 var(--px)}
+.weights span{display:block;font-size:15pt;line-height:1.5}
+/* voz */
+.chips{display:flex;flex-wrap:wrap;gap:2.5mm}
+.chips span{border:.5mm solid currentColor;border-radius:999px;padding:2mm 4.5mm;font:700 11.5pt IT}
+.chips.no span{opacity:.55;text-decoration:line-through}
+.quote{font:800 23pt/1.05 IT;letter-spacing:-.03em;margin:0 0 4mm}
+/* graficos */
+.icons{display:grid;grid-template-columns:repeat(4,1fr);gap:5mm}
+.icons img{width:100%;height:62mm;object-fit:cover;object-position:center 42%;border-radius:4mm}
+.win{width:100%;background:var(--p);border:.8mm solid var(--w);font-family:var(--px)}
+.win .bar2{display:flex;justify-content:space-between;background:var(--w);color:var(--pl);padding:1.5mm 2.5mm;font:600 10pt var(--px)}
+.win .body{padding:10mm;text-align:center;font:700 26pt var(--px)}
+/* fotos */
+.photos{display:grid;grid-template-columns:repeat(4,1fr);gap:5mm}
+.photos img{width:100%;height:100mm;object-fit:cover;border-radius:4mm}
+.apps{display:grid;grid-template-columns:1.1fr 1fr .62fr;gap:6mm;align-items:stretch}
+.apps .im{border-radius:4mm;overflow:hidden;background:#fff;display:grid;place-items:center;height:118mm}
+.apps img{max-width:100%;max-height:100%;object-fit:contain}
+.cap{font:600 8.5pt IT;opacity:.7;margin-top:2mm}
+ul{margin:0;padding-left:5mm} li{font:500 12pt/1.5 IT;margin-bottom:1.6mm}
+</style></head><body>
+
+<!-- 1 PORTADA -->
+<section class="pg cover">
+  <img src="/home/user/claude/aurum/marca/logo-rosa.png" alt="">
+  <div class="t">Manual de marca</div>
+  <div class="y">2026</div>
+</section>
+
+<!-- 2 ESENCIA -->
+<section class="pg">
+  <div class="eb">01 · Esencia</div>
+  <h2>Quiénes somos</h2>
+  <div class="grid2">
+    <div>
+      <p>Aurum Skin es una marca argentina de belleza y cuidado personal. Trae productos nuevos e innovadores, en tendencia afuera, que todavía casi no se consiguen en el país, con resultado inmediato y fáciles de usar en casa.</p>
+      <p>Hoy la marca tiene dos líneas: <b>glow</b> (resaltador de bronceado, sérum iluminador, lip oil y glitter) y <b>Faja invisible</b>, la cinta lifting transparente que levanta la piel al instante y no se nota bajo la ropa.</p>
+      <h3 style="margin-top:6mm">Promesa</h3>
+      <p>Belleza práctica y real: resultados al instante, sin procedimientos y sin exagerar lo que hace cada producto.</p>
+    </div>
+    <div class="card dark">
+      <h3>Personalidad</h3>
+      <div class="chips" style="margin:4mm 0 7mm"><span>Cálida</span><span>Cómplice</span><span>Glam</span><span>Divertida</span><span>Segura</span><span>Auténtica</span></div>
+      <h3>Para quién</h3>
+      <p style="margin:0">Mujeres que cuidan su imagen y buscan verse bien sin complicarse: antes del verano, de un evento o de una salida, cuando quieren usar lo que tengan ganas con seguridad.</p>
+    </div>
+  </div>
+  <div class="num">Aurum Skin · Manual de marca</div><img class="brand" src="/home/user/claude/aurum/marca/logo-bordo.png" alt="">
+</section>
+
+<!-- 3 LOGO -->
+<section class="pg">
+  <div class="eb">02 · Logo</div>
+  <h2>Logotipo</h2>
+  <div class="grid2">
+    <div class="logobox" style="background:var(--w)"><img src="/home/user/claude/aurum/marca/logo-rosa.png" alt=""></div>
+    <div class="logobox" style="background:var(--p)"><img src="/home/user/claude/aurum/marca/logo-bordo.png" alt=""></div>
+  </div>
+  <div class="grid2" style="margin-top:6mm">
+    <p class="small" style="margin:0"><b>Versión principal:</b> rosa sobre bordó. Es la de perfil de Instagram, packaging y portadas.</p>
+    <p class="small" style="margin:0"><b>Versión secundaria:</b> bordó sobre rosa o rosa claro. Para fondos claros, folletos y la tienda.</p>
+  </div>
+  <div class="num">Aurum Skin · Manual de marca</div><img class="brand" src="/home/user/claude/aurum/marca/logo-bordo.png" alt="">
+</section>
+
+<!-- 4 LOGO USOS -->
+<section class="pg">
+  <div class="eb">02 · Logo</div>
+  <h2>Cómo usarlo</h2>
+  <div class="grid2" style="align-items:center">
+    <div style="text-align:center">
+      <div class="clear"><img src="/home/user/claude/aurum/marca/logo-bordo.png" alt=""><i style="top:1.5mm;left:50%;translate:-50% 0">x</i><i style="left:2.5mm;top:50%;translate:0 -50%">x</i></div>
+      <p class="small" style="margin-top:4mm">Área de respeto: dejá libre alrededor del logo un espacio igual a la altura de la letra "a" (x).</p>
+    </div>
+    <div>
+      <h3>Reglas</h3>
+      <ul>
+        <li>Tamaño mínimo: 25 mm de ancho impreso o 120 px en pantalla.</li>
+        <li>Usalo solo en bordó, rosa o rosa claro, o sobre fotos con fondo liso que den buen contraste.</li>
+        <li>En el perfil de Instagram el logo va acompañado de estrellitas ✦; en el resto de las piezas se usa solo.</li>
+        <li>Pedí siempre el archivo PNG original, sin capturas de pantalla.</li>
+      </ul>
+    </div>
+  </div>
+  <h3 style="margin-top:8mm">Lo que no hay que hacer</h3>
+  <div class="wrong">
+    <div style="background:var(--p)"><img src="/home/user/claude/aurum/marca/logo-bordo.png" style="transform:scaleX(1.45)" alt=""><span>Estirar o deformar</span></div>
+    <div style="background:var(--p)"><img src="/home/user/claude/aurum/marca/logo-bordo.png" style="filter:hue-rotate(160deg) saturate(3)" alt=""><span>Cambiar los colores</span></div>
+    <div style="background:var(--p)"><img src="/home/user/claude/aurum/marca/logo-bordo.png" style="filter:drop-shadow(1.2mm 1.2mm 1mm rgba(0,0,0,.6))" alt=""><span>Agregar sombras o efectos</span></div>
+    <div style="background:#9a7f6b"><img src="/home/user/claude/aurum/marca/logo-bordo.png" alt=""><span style="color:#fff">Fondos sin contraste</span></div>
+  </div>
+  <div class="num">Aurum Skin · Manual de marca</div><img class="brand" src="/home/user/claude/aurum/marca/logo-bordo.png" alt="">
+</section>
+
+<!-- 5 COLORES -->
+<section class="pg">
+  <div class="eb">03 · Color</div>
+  <h2>Paleta</h2>
+  <div class="grid3">
+    <div class="sw"><div class="c" style="background:#3B0408"></div><div class="d"><b>Bordó Aurum</b><code>HEX #3B0408</code><code>RGB 59 · 4 · 8</code><code>Principal: fondos, textos y logo</code></div></div>
+    <div class="sw"><div class="c" style="background:#F9D4D3"></div><div class="d"><b>Rosa Aurum</b><code>HEX #F9D4D3</code><code>RGB 249 · 212 · 211</code><code>Principal: logo sobre bordó y fondos</code></div></div>
+    <div class="sw"><div class="c" style="background:#FCE4E3;border-bottom:.3mm solid #f0c9c8"></div><div class="d"><b>Rosa claro</b><code>HEX #FCE4E3</code><code>RGB 252 · 228 · 227</code><code>Fondos amplios y tienda</code></div></div>
+  </div>
+  <div class="grid3" style="margin-top:6mm">
+    <div class="sw"><div class="c" style="height:20mm;background:#5A0B12"></div><div class="d"><b>Bordó medio</b><code>HEX #5A0B12 · Detalles</code></div></div>
+    <div class="sw"><div class="c" style="height:20mm;background:#8E1B26"></div><div class="d"><b>Rojo vino</b><code>HEX #8E1B26 · Acentos y degradés</code></div></div>
+    <div class="sw"><div class="c" style="height:20mm;background:#F3B9BC"></div><div class="d"><b>Rosa medio</b><code>HEX #F3B9BC · Bordes y separadores</code></div></div>
+  </div>
+  <div class="bar"><div style="flex:45;background:#3B0408"></div><div style="flex:30;background:#F9D4D3"></div><div style="flex:15;background:#FCE4E3"></div><div style="flex:6;background:#8E1B26"></div><div style="flex:4;background:#F3B9BC"></div></div>
+  <p class="small" style="margin-top:2mm">Proporción de uso aproximada: bordó 45% · rosa 30% · rosa claro 15% · acentos 10%.</p>
+  <div class="num">Aurum Skin · Manual de marca</div><img class="brand" src="/home/user/claude/aurum/marca/logo-bordo.png" alt="">
+</section>
+
+<!-- 6 TIPOGRAFIA -->
+<section class="pg type">
+  <div class="eb">04 · Tipografía</div>
+  <h2>Letras</h2>
+  <div class="grid2">
+    <div class="card">
+      <div class="small" style="margin-bottom:3mm"><b>Principal · Inter Tight</b> (Google Fonts, gratuita)</div>
+      <div class="big">Aa Glow<br>al instante</div>
+      <div class="weights" style="margin-top:5mm"><span style="font-weight:800">ExtraBold 800 · títulos</span><span style="font-weight:700">Bold 700 · subtítulos y botones</span><span style="font-weight:500">Medium 500 · textos</span></div>
+      <p class="small" style="margin-top:3mm">Títulos grandes, en minúscula o tipo oración, con interletrado apretado.</p>
+    </div>
+    <div class="card dark">
+      <div class="small" style="margin-bottom:3mm;color:var(--p)"><b>Acento · Pixelify Sans</b> (Google Fonts, gratuita)</div>
+      <div class="px">diva mode</div>
+      <p style="margin-top:6mm">Tipografía pixelada para la estética retro de computadora ("aurum.exe", "diva mode", "activate").</p>
+      <p class="small" style="color:var(--p);opacity:.8">Solo en frases cortas y piezas especiales: folletos, stories y lanzamientos. Nunca en textos largos.</p>
+    </div>
+  </div>
+  <div class="num">Aurum Skin · Manual de marca</div><img class="brand" src="/home/user/claude/aurum/marca/logo-bordo.png" alt="">
+</section>
+
+<!-- 7 VOZ -->
+<section class="pg">
+  <div class="eb">05 · Voz</div>
+  <h2>Cómo hablamos</h2>
+  <div class="grid2">
+    <div>
+      <p>Cálida, cómplice y glam. Divertida pero segura, fresca y auténtica. Hablamos <b>de vos</b>, como una amiga que te recomienda algo que le funciona: directo, sin tecnicismos y sin exagerar.</p>
+      <h3 style="margin-top:6mm">Palabras que sí</h3>
+      <div class="chips"><span>glow</span><span>al instante</span><span>invisible</span><span>lift</span><span>sin sol</span><span>sin espera</span><span>diva</span><span>too glam for stress</span></div>
+      <h3 style="margin-top:6mm">Palabras que no</h3>
+      <div class="chips no"><span>milagro</span><span>permanente</span><span>adelgaza</span><span>reduce</span><span>barato</span></div>
+      <p class="small" style="margin-top:3mm">"Cirugía" solo para decir "sin cirugía". Nunca prometemos resultados permanentes ni usamos reseñas inventadas.</p>
+    </div>
+    <div class="card dark">
+      <h3 style="margin-bottom:5mm">Frases de la marca</h3>
+      <p class="quote">Too glam for stress.</p>
+      <p class="quote">Sin sol. Sin espera. Sin naranja.</p>
+      <p class="quote">El secreto de un glow dorado.</p>
+      <p class="quote">La faja que no se ve.</p>
+      <p class="quote" style="margin:0">Gracias por elegir Aurum.</p>
+    </div>
+  </div>
+  <div class="num">Aurum Skin · Manual de marca</div><img class="brand" src="/home/user/claude/aurum/marca/logo-bordo.png" alt="">
+</section>
+
+<!-- 8 ELEMENTOS GRAFICOS -->
+<section class="pg">
+  <div class="eb">06 · Elementos gráficos</div>
+  <h2>Íconos y recursos</h2>
+  <div class="icons">
+    <img src="/home/user/claude/aurum/marca/destacadas_bordo/envios.png" alt="">
+    <img src="/home/user/claude/aurum/marca/destacadas_rosa/pagos.png" alt="">
+    <img src="/home/user/claude/aurum/marca/destacadas_bordo/preguntas.png" alt="">
+    <img src="/home/user/claude/aurum/marca/destacadas_rosa/resaltador.png" alt="">
+  </div>
+  <p class="small" style="margin-top:3mm">Íconos de línea fina en un círculo, en bordó o rosa. Se usan en las destacadas de Instagram y en la tienda.</p>
+  <div class="grid2" style="margin-top:6mm;align-items:center">
+    <div class="win"><div class="bar2"><span>aurum.exe</span><span>×</span></div><div class="body">♥ diva mode</div></div>
+    <div>
+      <h3>Recursos</h3>
+      <ul>
+        <li>Estrellitas ✦ como detalle de brillo, siempre pocas y chicas.</li>
+        <li>Ventana retro "aurum.exe" para piezas lúdicas, con Pixelify Sans.</li>
+        <li>Botones y etiquetas con bordes redondeados (tipo píldora).</li>
+      </ul>
+    </div>
+  </div>
+  <div class="num">Aurum Skin · Manual de marca</div><img class="brand" src="/home/user/claude/aurum/marca/logo-bordo.png" alt="">
+</section>
+
+<!-- 9 FOTOGRAFIA -->
+<section class="pg">
+  <div class="eb">07 · Fotografía</div>
+  <h2>Estilo de fotos</h2>
+  <div class="photos">
+    <img src="/home/user/claude/aurum/marca/faja_invisible/fotos_fondo_rosa/faja_pierna_frente.jpg" alt="">
+    <img src="/home/user/claude/aurum/marca/faja_invisible/fotos_fondo_rosa/faja_abdomen_colocando.jpg" alt="">
+    <img src="/home/user/claude/aurum/marca/faja_invisible/fotos_fondo_rosa/faja_pierna_vestido.jpg" alt="">
+    <img src="/home/user/claude/aurum/marca/faja_invisible/fotos_fondo_rosa/faja_brazo_1.jpg" alt="">
+  </div>
+  <div class="grid3" style="margin-top:6mm">
+    <p class="small" style="margin:0"><b>Fondo</b> rosa liso, sin objetos que distraigan. Ropa blanca o en tonos neutros.</p>
+    <p class="small" style="margin:0"><b>Luz</b> natural y suave. Piel real, de distintos cuerpos y edades, sin retoques exagerados.</p>
+    <p class="small" style="margin:0"><b>Tomas</b> de producto puesto, paso a paso con las manos y antes/después del mismo ángulo.</p>
+  </div>
+  <div class="num">Aurum Skin · Manual de marca</div><img class="brand" src="/home/user/claude/aurum/marca/logo-bordo.png" alt="">
+</section>
+
+<!-- 10 APLICACIONES -->
+<section class="pg">
+  <div class="eb">08 · Aplicaciones</div>
+  <h2>La marca en uso</h2>
+  <div class="apps">
+    <div><div class="im" style="background:#F6F1F0"><img src="/home/user/claude/aurum/marca/faja_invisible/Faja_Invisible_Aurum.png" alt=""></div><div class="cap">Packaging · Faja invisible</div></div>
+    <div><div class="im"><img src="/home/user/claude/aurum/marca/faja_invisible/Cartel_Faja_Invisible.png" alt=""></div><div class="cap">Pieza de campaña · "La faja que no se ve"</div></div>
+    <div><div class="im" style="background:var(--pl)"><img src="/home/user/claude/aurum/marca/faja_invisible/folleto/v2/Folleto_A6_v2_frente_300dpi.png" alt=""></div><div class="cap">Folleto A6 · frente</div></div>
+  </div>
+  <div class="num">Aurum Skin · Manual de marca</div><img class="brand" src="/home/user/claude/aurum/marca/logo-bordo.png" alt="">
+</section>
+
+</body></html>
