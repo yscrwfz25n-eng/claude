@@ -1,0 +1,31 @@
+{%- if product.handle contains 'faja' -%}
+<div class="av-live"><span class="av-live__dot"></span><span><b class="av-live__n">9</b> personas viendo este producto</span></div>
+<style>
+  .av-live{display:flex;align-items:center;justify-content:center;gap:9px;margin:4px 0 18px;font:600 14px/1.2 "Inter Tight",sans-serif;color:#3B0408}
+  .av-live b{font-weight:800}
+  .av-live__dot{position:relative;flex:none;width:9px;height:9px;border-radius:50%;background:#22C55E}
+  .av-live__dot::after{content:"";position:absolute;inset:0;border-radius:50%;background:#22C55E;animation:avLive 1.6s ease-out infinite}
+  @keyframes avLive{0%{transform:scale(1);opacity:.7}100%{transform:scale(2.8);opacity:0}}
+  @media (prefers-reduced-motion:reduce){.av-live__dot::after{animation:none}}
+</style>
+<script>
+  (function () {
+    var MIN = 3, MAX = 17, KEY = 'av_live_n', n;
+    try { n = parseInt(sessionStorage.getItem(KEY), 10); } catch (e) {}
+    if (!(n >= MIN && n <= MAX)) n = MIN + Math.floor(Math.random() * (MAX - MIN + 1));
+    function show() {
+      document.querySelectorAll('.av-live__n').forEach(function (el) { el.textContent = n; });
+      try { sessionStorage.setItem(KEY, n); } catch (e) {}
+    }
+    function tick() {
+      var d = [-2, -1, 1, 2][Math.floor(Math.random() * 4)];
+      if (n + d > MAX || n + d < MIN) d = -d;
+      n += d;
+      show();
+      setTimeout(tick, 3000 + Math.random() * 4000);
+    }
+    show();
+    setTimeout(tick, 3000 + Math.random() * 4000);
+  })();
+</script>
+{%- endif -%}
