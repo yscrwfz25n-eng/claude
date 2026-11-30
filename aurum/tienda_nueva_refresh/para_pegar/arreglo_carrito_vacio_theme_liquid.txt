@@ -1,0 +1,12 @@
+<!-- Pegar en layout/theme.liquid, justo arriba de </body> -->
+<script>
+  (function () {
+    var d = document.querySelector('cart-drawer');
+    if (!d) return;
+    function fix() {
+      if (d.classList.contains('is-empty') && d.querySelector('.cart-item')) d.classList.remove('is-empty');
+    }
+    new MutationObserver(fix).observe(d, { attributes: true, attributeFilter: ['class'], childList: true, subtree: true });
+    fix();
+  })();
+</script>
