@@ -1,0 +1,99 @@
+{%- comment -%}
+  AV Legal + WhatsApp
+  Barra legal del pie (contacto, datos del vendedor, botón de arrepentimiento, QR Data Fiscal de ARCA)
+  y botón flotante de WhatsApp. Se agrega desde Personalizar › Pie de página › Agregar sección › "AV Legal y WhatsApp".
+{%- endcomment -%}
+{%- liquid
+  assign wa = section.settings.whatsapp | remove: ' ' | remove: '-' | remove: '+'
+  assign wa_msg = section.settings.wa_msg | url_encode
+  assign wa_link = 'https://wa.me/' | append: wa | append: '?text=' | append: wa_msg
+-%}
+
+<div class="av-legal" id="av-legal-{{ section.id }}">
+  <div class="av-legal__in">
+    <div class="av-legal__col">
+      <p class="av-legal__h">Atención a clientas</p>
+      {%- if wa != blank -%}
+        <p><a href="{{ wa_link }}" target="_blank" rel="noopener">WhatsApp {{ section.settings.wa_label }}</a></p>
+      {%- endif -%}
+      {%- if section.settings.email != blank -%}
+        <p><a href="mailto:{{ section.settings.email }}">{{ section.settings.email }}</a></p>
+      {%- endif -%}
+      {%- if section.settings.horario != blank -%}<p>{{ section.settings.horario }}</p>{%- endif -%}
+    </div>
+
+    <div class="av-legal__col">
+      <p class="av-legal__h">Datos del vendedor</p>
+      {%- if section.settings.titular != blank -%}<p>{{ section.settings.titular }}</p>{%- endif -%}
+      {%- if section.settings.cuit != blank -%}<p>CUIT {{ section.settings.cuit }}</p>{%- endif -%}
+      {%- if section.settings.condicion != blank -%}<p>{{ section.settings.condicion }}</p>{%- endif -%}
+      {%- if section.settings.domicilio != blank -%}<p>{{ section.settings.domicilio }}</p>{%- endif -%}
+    </div>
+
+    <div class="av-legal__col av-legal__col--end">
+      {%- if section.settings.arrep_url != blank -%}
+        <a class="av-legal__arrep" href="{{ section.settings.arrep_url }}">Botón de arrepentimiento</a>
+      {%- endif -%}
+      {%- if section.settings.f960_url != blank -%}
+        <a class="av-legal__f960" href="{{ section.settings.f960_url }}" target="_F960AFIPInfo" rel="noopener">
+          <img src="https://www.afip.gob.ar/images/f960/DATAWEB.jpg" alt="Data Fiscal ARCA" width="60" height="82" loading="lazy">
+        </a>
+      {%- endif -%}
+    </div>
+  </div>
+</div>
+
+{%- if section.settings.show_float and wa != blank -%}
+  <a class="av-wa" href="{{ wa_link }}" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4a10.4 10.4 0 0 1-1.7-5.7C5.1 10 10 5.3 16 5.3S26.9 10 26.9 15.8 22 26.4 16 26.4zm6-7.9c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.4 1.4.6 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+  </a>
+{%- endif -%}
+
+<style>
+  #av-legal-{{ section.id }}{background:{{ section.settings.bg }};color:{{ section.settings.fg }};font-family:"Inter Tight","Helvetica Neue",Arial,system-ui,sans-serif}
+  #av-legal-{{ section.id }} .av-legal__in{max-width:1200px;margin:0 auto;padding:28px 20px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:start}
+  #av-legal-{{ section.id }} p{margin:0 0 4px;font-size:14px;line-height:1.45}
+  #av-legal-{{ section.id }} .av-legal__h{font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase;opacity:.75;margin-bottom:8px}
+  #av-legal-{{ section.id }} a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+  #av-legal-{{ section.id }} .av-legal__col--end{display:flex;flex-direction:column;align-items:flex-end;gap:14px}
+  #av-legal-{{ section.id }} .av-legal__arrep{display:inline-block;text-decoration:none;border:2px solid currentColor;border-radius:999px;padding:10px 20px;font-weight:700;font-size:14px}
+  #av-legal-{{ section.id }} .av-legal__f960 img{display:block;width:60px;height:auto}
+  @media (max-width:749px){
+    #av-legal-{{ section.id }} .av-legal__in{grid-template-columns:1fr;text-align:center;gap:18px}
+    #av-legal-{{ section.id }} .av-legal__col--end{align-items:center}
+  }
+  .av-wa{position:fixed;right:18px;bottom:18px;z-index:60;width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.22);transition:transform .2s}
+  .av-wa:hover{transform:scale(1.06)}
+  .av-wa svg{width:30px;height:30px}
+  @media (prefers-reduced-motion:reduce){.av-wa{transition:none}}
+</style>
+
+{% schema %}
+{
+  "name": "AV Legal y WhatsApp",
+  "tag": "section",
+  "class": "av-legal-section",
+  "settings": [
+    { "type": "header", "content": "WhatsApp" },
+    { "type": "text", "id": "whatsapp", "label": "Número de WhatsApp (con 549, sin espacios)", "default": "5491122845981" },
+    { "type": "text", "id": "wa_label", "label": "Número como se muestra", "default": "11 2284-5981" },
+    { "type": "text", "id": "wa_msg", "label": "Mensaje inicial", "default": "¡Hola Aurum! Tengo una consulta" },
+    { "type": "checkbox", "id": "show_float", "label": "Mostrar botón flotante de WhatsApp", "default": true },
+    { "type": "header", "content": "Contacto" },
+    { "type": "text", "id": "email", "label": "Mail de atención", "default": "skin.aurum@gmail.com" },
+    { "type": "text", "id": "horario", "label": "Horario de atención", "default": "Lunes a viernes de 10 a 18 hs" },
+    { "type": "header", "content": "Datos del vendedor (Ley 24.240)" },
+    { "type": "text", "id": "titular", "label": "Titular (nombre y apellido o razón social)" },
+    { "type": "text", "id": "cuit", "label": "CUIT" },
+    { "type": "text", "id": "condicion", "label": "Condición frente al IVA", "default": "Responsable Monotributo" },
+    { "type": "text", "id": "domicilio", "label": "Domicilio", "info": "El mismo que figura en tu Data Fiscal de ARCA." },
+    { "type": "header", "content": "Legales" },
+    { "type": "text", "id": "arrep_url", "label": "Link del botón de arrepentimiento", "default": "/pages/arrepentimiento" },
+    { "type": "text", "id": "f960_url", "label": "Link del QR Data Fiscal (F960)", "info": "Pegá el link que te da ARCA, del tipo http://qr.afip.gob.ar/?qr=..." },
+    { "type": "header", "content": "Colores" },
+    { "type": "color", "id": "bg", "label": "Fondo", "default": "#3B0408" },
+    { "type": "color", "id": "fg", "label": "Texto", "default": "#F9D4D3" }
+  ],
+  "presets": [ { "name": "AV Legal y WhatsApp" } ]
+}
+{% endschema %}
