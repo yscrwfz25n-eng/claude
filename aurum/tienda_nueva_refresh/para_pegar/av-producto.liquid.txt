@@ -402,6 +402,11 @@
   cart-drawer .drawer__close .svg-wrapper,cart-drawer .drawer__close svg{width:12px;height:12px;color:#F9D4D3}
   .av-cd-banner{margin:0 0 10px;padding:9px 12px;border-radius:12px;background:#FCE4E3;font:600 12.5px/1.35 "Inter Tight",sans-serif;color:#3B0408;display:flex;gap:9px;align-items:center}
   .av-cd-banner svg{flex:none;width:18px;height:18px}
+  .av-cd-ship{flex:1;min-width:0;display:grid;gap:7px}
+  .av-cd-bar{position:relative;height:6px;border-radius:99px;background:rgba(59,4,8,.15)}
+  .av-cd-bar i{position:absolute;top:0;bottom:0;left:0;border-radius:99px;background:#3B0408;transition:width .4s}
+  .av-cd-bar em{position:absolute;top:-3px;width:2px;height:12px;margin-left:-1px;border-radius:2px;background:#3B0408}
+  .av-cd-ship small{font-size:11.5px;font-weight:500;opacity:.8}
   .av-cd-up{margin:0 0 14px;padding:10px 12px;border-radius:14px;background:#FCE4E3;border:1px solid rgba(59,4,8,.08)}
   .av-cd-up__lbl{font:800 10px "Inter Tight",sans-serif;letter-spacing:.14em;text-transform:uppercase;margin:0 0 8px}
   .av-cd-up__row{display:flex;align-items:center;gap:10px}
@@ -497,7 +502,13 @@
       if (!scroll) { CD.dataset.avDone = '1'; return; }
       var banner = document.createElement('div');
       banner.className = 'av-cd-banner';
-      banner.innerHTML = ICON.truck + '<span>Envío gratis a sucursal en la <b>Faja invisible</b>. A domicilio, desde 2 sobres.</span>';
+      var SUC = 3499900, DOM = 4999900, tot = cart.total_price;
+      var msg = tot >= DOM ? '¡Tenés <b>envío gratis a domicilio</b>!'
+        : tot >= SUC ? '¡Ya tenés envío gratis a sucursal! Te faltan <b>' + money(DOM - tot) + '</b> para envío gratis a domicilio.'
+        : 'Te faltan <b>' + money(SUC - tot) + '</b> para envío gratis a sucursal.';
+      banner.innerHTML = ICON.truck + '<div class="av-cd-ship"><span>' + msg + '</span>' +
+        '<div class="av-cd-bar"><i style="width:' + Math.min(100, Math.round(tot / DOM * 100)) + '%"></i><em style="left:' + Math.round(SUC / DOM * 100) + '%"></em></div>' +
+        '<small>Sucursal: 3 a 6 días hábiles · Domicilio: 2 a 5 días hábiles</small></div>';
       scroll.insertAdjacentElement('afterbegin', banner);
       var ci = CD.querySelector('cart-drawer-items'); if (ci) ci.scrollLeft = 0;
 
