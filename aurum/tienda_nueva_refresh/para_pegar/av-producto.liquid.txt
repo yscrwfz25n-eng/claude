@@ -623,6 +623,7 @@
             f.insertAdjacentElement('afterend', m);
             return;
           }
+          CD.classList.remove('is-empty');
           CD.renderContents(res);
         })
         .catch(function () { f.submit(); })
