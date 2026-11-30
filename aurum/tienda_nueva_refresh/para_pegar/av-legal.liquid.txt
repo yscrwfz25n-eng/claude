@@ -1,6 +1,6 @@
 {%- comment -%}
   AV Legal + WhatsApp
-  Barra legal del pie (contacto, datos del vendedor, botón de arrepentimiento, QR Data Fiscal de ARCA)
+  Barra legal del pie (contacto, botón de arrepentimiento y QR Data Fiscal de ARCA)
   y botón flotante de WhatsApp. Se agrega desde Personalizar › Pie de página › Agregar sección › "AV Legal y WhatsApp".
 {%- endcomment -%}
 {%- liquid
@@ -24,14 +24,6 @@
       {%- if section.settings.horario != blank -%}<p>{{ section.settings.horario }}</p>{%- endif -%}
     </div>
 
-    <div class="av-legal__col">
-      <p class="av-legal__h">Datos del vendedor</p>
-      {%- if section.settings.titular != blank -%}<p>{{ section.settings.titular }}</p>{%- endif -%}
-      {%- if section.settings.cuit != blank -%}<p>CUIT {{ section.settings.cuit }}</p>{%- endif -%}
-      {%- if section.settings.condicion != blank -%}<p>{{ section.settings.condicion }}</p>{%- endif -%}
-      {%- if section.settings.domicilio != blank -%}<p>{{ section.settings.domicilio }}</p>{%- endif -%}
-    </div>
-
     <div class="av-legal__col av-legal__col--end">
       {%- if wa != blank -%}
         <a class="av-legal__arrep" href="{{ arrep_link }}" target="_blank" rel="noopener">Botón de arrepentimiento</a>
@@ -53,7 +45,7 @@
 
 <style>
   #av-legal-{{ section.id }}{background:{{ section.settings.bg }};color:{{ section.settings.fg }};font-family:"Inter Tight","Helvetica Neue",Arial,system-ui,sans-serif}
-  #av-legal-{{ section.id }} .av-legal__in{max-width:1200px;margin:0 auto;padding:28px 20px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:start}
+  #av-legal-{{ section.id }} .av-legal__in{max-width:1200px;margin:0 auto;padding:28px 20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}
   #av-legal-{{ section.id }} p{margin:0 0 4px;font-size:14px;line-height:1.45}
   #av-legal-{{ section.id }} .av-legal__h{font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase;opacity:.75;margin-bottom:8px}
   #av-legal-{{ section.id }} a{color:inherit;text-decoration:underline;text-underline-offset:3px}
@@ -84,11 +76,6 @@
     { "type": "header", "content": "Contacto" },
     { "type": "text", "id": "email", "label": "Mail de atención", "default": "skin.aurum@gmail.com" },
     { "type": "text", "id": "horario", "label": "Horario de atención", "default": "Lunes a viernes de 10 a 18 hs" },
-    { "type": "header", "content": "Datos del vendedor (Ley 24.240)" },
-    { "type": "text", "id": "titular", "label": "Titular (nombre y apellido o razón social)" },
-    { "type": "text", "id": "cuit", "label": "CUIT" },
-    { "type": "text", "id": "condicion", "label": "Condición frente al IVA", "default": "Responsable Monotributo" },
-    { "type": "text", "id": "domicilio", "label": "Domicilio", "info": "El mismo que figura en tu Data Fiscal de ARCA." },
     { "type": "header", "content": "Legales" },
     { "type": "textarea", "id": "arrep_msg", "label": "Mensaje del botón de arrepentimiento (va al WhatsApp)", "default": "Hola Aurum, quiero arrepentirme de mi compra.\nNombre y apellido:\nNúmero de pedido:\nMail con el que compré:\nProducto/s:\nMotivo (opcional):" },
     { "type": "checkbox", "id": "show_f960", "label": "Mostrar QR Data Fiscal de ARCA", "info": "Activalo cuando tengas el link del QR.", "default": false },
