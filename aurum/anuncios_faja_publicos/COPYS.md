@@ -1,7 +1,7 @@
 # Anuncios Faja invisible · 3 públicos
 
 Cada público tiene su conjunto de anuncios (Meta Ads: Instagram + Facebook):
-- **Videos:** 9:16, sin cortes. Top corto y Brazos con su audio original; los otros 5 con la canción del video Top corto. Al final aparece la oferta (envío gratis, 10% OFF por transferencia y 3 cuotas) durante 4 segundos. Sin precios.
+- **Videos:** 9:16, sin cortes. Top corto con su audio original; los demás con la canción del video Top corto. Al final aparece la oferta (envío gratis, 10% OFF por transferencia y 3 cuotas) durante 4 segundos. Sin precios.
 - **Fotos:** cada una en dos tamaños. `_feed` (4:5) es para el feed y `_historia` (9:16) para historias y reels.
 - **Carrusel:** 5 tarjetas cuadradas. La 5 es la oferta.
 
@@ -56,7 +56,7 @@ Pedila ahora y llegá con todo a las fiestas.
 |---|---|
 | Video "Lista para las fiestas" | Videos/P2_eventos_V1_fiestas.mp4 |
 | Video "El truco para tu vestido de fiesta" | Videos/P2_eventos_V2_vestido-de-fiesta.mp4 |
-| Video "Brazos firmes para el casamiento" | Videos/P2_eventos_V3_brazos.mp4 |
+| Video "Vestido corto para el casamiento" | Videos/P2_eventos_V3_vestido-corto.mp4 |
 | Foto "Para cada fiesta de la temporada" | Fotos/P2_eventos_F1_vestido-ajustado_feed.jpg + _historia.jpg |
 | Foto "Debajo del vestido no se ve" | Fotos/P2_eventos_F2_no-se-ve_feed.jpg + _historia.jpg |
 | Carrusel "¿Ya tenés el vestido?" | Carrusel/P2_eventos_carrusel_1 a 5 |
