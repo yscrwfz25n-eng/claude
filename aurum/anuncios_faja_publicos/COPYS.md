@@ -61,7 +61,7 @@ Pedila ahora y llegá con todo a las fiestas.
 | Foto "Debajo del vestido no se ve" | Fotos/P2_eventos_F2_no-se-ve_feed.jpg + _historia.jpg |
 | Carrusel "¿Ya tenés el vestido?" | Carrusel/P2_eventos_carrusel_1 a 5 |
 
-Títulos por tarjeta del carrusel: 1 "¿Ya tenés el vestido?" · 2 "Panza" · 3 "Piernas" · 4 "Brazos" · 5 "Envío gratis a domicilio".
+Títulos por tarjeta del carrusel: 1 "¿Ya tenés el vestido?" · 2 "Panza" · 3 "Piernas" · 4 "Glúteos" · 5 "Envío gratis a domicilio".
 
 ---
 
@@ -88,7 +88,7 @@ Envío gratis a domicilio desde 2 sobres 🚚
 | Foto "Efecto lift para tus salidas" | Fotos/P3_mamas_F2_efecto-lift_feed.jpg + _historia.jpg |
 | Carrusel "Para vos" | Carrusel/P3_mamas_carrusel_1 a 5 |
 
-Títulos por tarjeta del carrusel: 1 "Para vos" · 2 "Panza" · 3 "Piernas" · 4 "Brazos" · 5 "Envío gratis a domicilio".
+Títulos por tarjeta del carrusel: 1 "Para vos" · 2 "Panza" · 3 "Piernas" · 4 "Glúteos" · 5 "Envío gratis a domicilio".
 
 ---
 
