@@ -1,7 +1,7 @@
 # Anuncios Faja invisible · 3 públicos
 
 Cada público tiene su conjunto de anuncios (Meta Ads: Instagram + Facebook):
-- **Videos:** 9:16, sin cortes y con su música original. Al final aparece la oferta durante 4 segundos.
+- **Videos:** 9:16, sin cortes. Top corto y Brazos con su audio original; los otros 5 con la canción del video Top corto. Al final aparece la oferta (envío gratis, 10% OFF por transferencia y 3 cuotas) durante 4 segundos. Sin precios.
 - **Fotos:** cada una en dos tamaños. `_feed` (4:5) es para el feed y `_historia` (9:16) para historias y reels.
 - **Carrusel:** 5 tarjetas cuadradas. La 5 es la oferta.
 
@@ -18,7 +18,7 @@ Botón para todos: **Comprar** → https://aurumskin.com.ar/products/faja-invisi
 ¿Salís este finde? 🔥
 Top corto, mini o vestido ajustado: la Faja invisible es una cinta transparente que alisa la panza y las piernas al instante. No se ve debajo de la ropa y te la ponés en 30 segundos.
 
-2 sobres $49.999 con envío gratis a domicilio 🚚
+Envío gratis a domicilio desde 2 sobres 🚚
 💸 10% OFF pagando por transferencia · 💳 3 cuotas sin interés
 ```
 **Título:** Ponete lo que quieras este finde
@@ -32,7 +32,7 @@ Top corto, mini o vestido ajustado: la Faja invisible es una cinta transparente 
 | Foto "Mini y shorts sin pensarlo" | Fotos/P1_jovenes_F2_mini-y-shorts_feed.jpg + _historia.jpg |
 | Carrusel "¿Salís este finde?" | Carrusel/P1_jovenes_carrusel_1 a 5 |
 
-Títulos por tarjeta del carrusel: 1 "¿Salís este finde?" · 2 "Top corto" · 3 "Mini y shorts" · 4 "Lista en 30 segundos" · 5 "2 sobres $49.999".
+Títulos por tarjeta del carrusel: 1 "¿Salís este finde?" · 2 "Top corto" · 3 "Mini y shorts" · 4 "Lista en 30 segundos" · 5 "Envío gratis a domicilio".
 
 ---
 
@@ -45,7 +45,7 @@ Títulos por tarjeta del carrusel: 1 "¿Salís este finde?" · 2 "Top corto" · 
 Navidad, Año Nuevo, casamientos, XV… ¿ya tenés el vestido? ✨
 La Faja invisible alisa la panza, las piernas y los brazos al instante. Sin faja y sin que se note. Es finita, entra en la cartera y dura hasta 16 horas.
 
-2 sobres $49.999 con envío gratis a domicilio 🚚
+Envío gratis a domicilio desde 2 sobres 🚚
 💸 10% OFF pagando por transferencia · 💳 3 cuotas sin interés
 Pedila ahora y llegá con todo a las fiestas.
 ```
@@ -61,7 +61,7 @@ Pedila ahora y llegá con todo a las fiestas.
 | Foto "Debajo del vestido no se ve" | Fotos/P2_eventos_F2_no-se-ve_feed.jpg + _historia.jpg |
 | Carrusel "¿Ya tenés el vestido?" | Carrusel/P2_eventos_carrusel_1 a 5 |
 
-Títulos por tarjeta del carrusel: 1 "¿Ya tenés el vestido?" · 2 "Panza" · 3 "Piernas" · 4 "Entra en tu cartera" · 5 "2 sobres $49.999".
+Títulos por tarjeta del carrusel: 1 "¿Ya tenés el vestido?" · 2 "Panza" · 3 "Piernas" · 4 "Entra en tu cartera" · 5 "Envío gratis a domicilio".
 
 ---
 
@@ -74,7 +74,7 @@ Títulos por tarjeta del carrusel: 1 "¿Ya tenés el vestido?" · 2 "Panza" · 3
 Para vos, que también merecés sentirte cómoda con tu ropa 🤍
 La Faja invisible es una cinta transparente que levanta y alisa la panza, las piernas y los brazos al instante. Ideal para esa salida, el cumple o la cena con amigas. Dura hasta 16 horas y no se ve.
 
-2 sobres $49.999 con envío gratis a domicilio 🚚
+Envío gratis a domicilio desde 2 sobres 🚚
 💸 10% OFF pagando por transferencia · 💳 3 cuotas sin interés
 ```
 **Título:** Volvé a usar lo que te gusta
@@ -88,7 +88,7 @@ La Faja invisible es una cinta transparente que levanta y alisa la panza, las pi
 | Foto "Efecto lift para tus salidas" | Fotos/P3_mamas_F2_efecto-lift_feed.jpg + _historia.jpg |
 | Carrusel "Para vos" | Carrusel/P3_mamas_carrusel_1 a 5 |
 
-Títulos por tarjeta del carrusel: 1 "Para vos" · 2 "Panza" · 3 "Piernas" · 4 "Hasta 16 horas" · 5 "2 sobres $49.999".
+Títulos por tarjeta del carrusel: 1 "Para vos" · 2 "Panza" · 3 "Piernas" · 4 "Hasta 16 horas" · 5 "Envío gratis a domicilio".
 
 ---
 
