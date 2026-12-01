@@ -51,3 +51,14 @@ Cómoda, finita y al ras de la piel 🤍
 Envío gratis a sucursal Andreani desde $34.999 y a domicilio desde $49.999.
 Link en la bio ✨
 #aurumskin #fajainvisible #enviogratis
+
+## Reel 1 · El truco para tu vestido ajustado
+El truco para tu vestido ajustado, en 3 pasos 🤫
+Despegás, pegás y levantás. Listo, al instante ✨
+Link en la bio
+#aurumskin #fajainvisible #tutorial #vestido
+
+## Reel 2 · Llevala a donde vayas
+Entra en tu cartera, dura hasta 16 horas y va en piernas, abdomen y brazos 👜
+¿La sumás? Envío gratis a sucursal desde $34.999.
+#aurumskin #fajainvisible #enviogratis
