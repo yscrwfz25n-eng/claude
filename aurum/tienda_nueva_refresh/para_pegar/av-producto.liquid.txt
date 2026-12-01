@@ -38,6 +38,12 @@
   .av-faja #MainContent .av-pk-ready variant-selects{display:none!important}
   .av-pp #MainContent .product__title{text-align:center;margin-bottom:6px}
 
+  /* Píldora de pagos arriba del título */
+  .av-pill{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 10px;width:fit-content;max-width:100%;margin:0 auto 14px;
+    padding:9px 18px;border-radius:999px;background:#3B0408;color:#F9D4D3;font:600 13px/1.25 "Inter Tight",sans-serif;text-align:center}
+  .av-pill b{font-weight:800}
+  .av-pill i{width:4px;height:4px;border-radius:50%;background:#F9D4D3;opacity:.6}
+  @media (max-width:480px){.av-pill{border-radius:18px;font-size:12.5px}.av-pill i{display:none}.av-pill span{flex-basis:100%}}
   /* 3 beneficios en píldoras */
   .av-bul{list-style:none;margin:14px 0 26px;padding:0;display:flex;flex-direction:column;align-items:center;gap:8px}
   .av-bul li{display:inline-flex;align-items:center;gap:8px;background:#FCE4E3;border-radius:999px;padding:8px 16px 8px 10px;
@@ -117,6 +123,7 @@
 {%- endunless -%}
 {%- if kind == 'faja' -%}
 <div id="av-src" data-kind="faja" data-prices="{{ av_prices | escape }}">
+  <div class="av-pill" data-av-pill><span>💸 <b>10% OFF</b> pagando por transferencia</span><i></i><span>💳 <b>3 cuotas sin interés</b></span></div>
   <ul class="av-bul" data-av-bul>
     <li>Levanta y alisa la piel al instante</li>
     <li>Resiste agua y transpiración</li>
@@ -237,6 +244,7 @@
 
 {%- elsif kind != '' -%}
 <div id="av-src" data-kind="{{ kind }}" data-prices="{{ av_prices | escape }}">
+  <div class="av-pill" data-av-pill><span>💸 <b>10% OFF</b> pagando por transferencia</span><i></i><span>💳 <b>3 cuotas sin interés</b></span></div>
   <ul class="av-bul" data-av-bul>
     {%- case kind -%}
       {%- when 'res' -%}<li>Realza tu bronceado al instante</li><li>Brillo dorado que ilumina la piel</li><li>Sale con agua y jabón</li>
@@ -329,6 +337,8 @@
     var wrap = src.querySelector('[data-av-packs-wrap]');
     var packs = src.querySelector('[data-av-packs]');
     var afterBuy = src.querySelector('[data-av-after]');
+    var pill = src.querySelector('[data-av-pill]');
+    if (title && pill) title.insertAdjacentElement('beforebegin', pill);
     after(title, bul);
     if (buy && wrap) buy.insertAdjacentElement('beforebegin', wrap);
     after(buy, afterBuy);
