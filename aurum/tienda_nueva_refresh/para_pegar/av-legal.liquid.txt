@@ -9,6 +9,7 @@
   assign wa_link = 'https://wa.me/' | append: wa | append: '?text=' | append: wa_msg
   assign arrep_msg = section.settings.arrep_msg | url_encode | replace: '+', '%20'
   assign arrep_link = 'https://wa.me/' | append: wa | append: '?text=' | append: arrep_msg
+  assign f960 = section.settings.f960_url | default: 'http://qr.afip.gob.ar/?qr=DGH2h-DrzgrVkd5i-eVFVQ,,'
 -%}
 
 <div class="av-legal" id="av-legal-{{ section.id }}">
@@ -28,8 +29,8 @@
       {%- if wa != blank -%}
         <a class="av-legal__arrep" href="{{ arrep_link }}" target="_blank" rel="noopener">Botón de arrepentimiento</a>
       {%- endif -%}
-      {%- if section.settings.show_f960 and section.settings.f960_url != blank -%}
-        <a class="av-legal__f960" href="{{ section.settings.f960_url }}" target="_F960AFIPInfo" rel="noopener">
+      {%- if f960 != blank -%}
+        <a class="av-legal__f960" href="{{ f960 }}" target="_F960AFIPInfo" rel="noopener">
           <img src="https://www.afip.gob.ar/images/f960/DATAWEB.jpg" alt="Data Fiscal ARCA" width="60" height="82" loading="lazy">
         </a>
       {%- endif -%}
@@ -78,8 +79,7 @@
     { "type": "text", "id": "horario", "label": "Horario de atención", "default": "Lunes a viernes de 10 a 18 hs" },
     { "type": "header", "content": "Legales" },
     { "type": "textarea", "id": "arrep_msg", "label": "Mensaje del botón de arrepentimiento (va al WhatsApp)", "default": "Hola Aurum, quiero arrepentirme de mi compra.\nNombre y apellido:\nNúmero de pedido:\nMail con el que compré:\nProducto/s:\nMotivo (opcional):" },
-    { "type": "checkbox", "id": "show_f960", "label": "Mostrar QR Data Fiscal de ARCA", "info": "Activalo cuando tengas el link del QR.", "default": false },
-    { "type": "text", "id": "f960_url", "label": "Link del QR Data Fiscal (F960)", "info": "Pegá el link que te da ARCA, del tipo http://qr.afip.gob.ar/?qr=..." },
+    { "type": "text", "id": "f960_url", "label": "Link del QR Data Fiscal (F960)", "info": "Ya viene cargado el de aurumskin.com.ar. Cambialo solo si ARCA te da uno nuevo." },
     { "type": "header", "content": "Colores" },
     { "type": "color", "id": "bg", "label": "Fondo", "default": "#3B0408" },
     { "type": "color", "id": "fg", "label": "Texto", "default": "#F9D4D3" }
