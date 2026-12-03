@@ -26,7 +26,7 @@ Envío gratis a domicilio desde 2 sobres 🚚
 | E_V4_casamiento.mp4 | 12 · conjunto violeta | Vestido ajustado para el casamiento / Panza más lisa debajo, sin faja |
 | E_V5_ano-nuevo.mp4 | 1 · remera rosa | Lista para Año Nuevo / Panza más lisa debajo del vestido |
 | E_V6_brinda-tranquila.mp4 | 6 · conjunto verde | Brindá tranquila / Panza más lisa debajo del vestido |
-| E_V7_vestido-guardado.mp4 | 8 · top negro (sin la placa de Liftea, con música) | Ese vestido de fiesta que tenés guardado / Usalo con la panza más lisa |
+| E_V7_cena-de-fin-de-ano.mp4 | 15 · remera y jean negros (video nuevo) | Para la cena de fin de año, sin faja / Debajo del jean o del vestido, no se nota |
 | E_V8_vestido-corto.mp4 | 4 · short negro | Vestido corto para el casamiento / Debajo, piernas más lisas |
 | E_V9_mangas.mp4 | 10 · señora de anteojos, brazos (con música) | Vestido con mangas para la fiesta / Brazos más lisos debajo de la manga |
 | E_V10_fotos-de-la-fiesta.mp4 | 7 · rubia, brazos | Las fotos de la fiesta, sin pensarlo / Brazos más lisos debajo de la manga |
@@ -54,7 +54,7 @@ Cada video suena de corrido hasta el final de la placa de Aurum. Lovefool desde 
 - E_V4_casamiento.mp4 → Crazy In Love
 - E_V5_ano-nuevo.mp4 → Lovefool
 - E_V6_brinda-tranquila.mp4 → Like A Prayer
-- E_V7_vestido-guardado.mp4 → Like A Prayer
+- E_V7_cena-de-fin-de-ano.mp4 → Like A Prayer
 - E_V8_vestido-corto.mp4 → Lovefool
 - E_V9_mangas.mp4 → Lovefool
 - E_V10_fotos-de-la-fiesta.mp4 → Lovefool

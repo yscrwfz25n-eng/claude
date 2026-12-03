@@ -2,7 +2,7 @@
 
 Público: mujeres de 35 a 50, mamás, con salidas sociales (cumples, cenas con amigas, reuniones).
 Mensaje: algo cómodo y rápido, sin faja que apriete y sin tratamientos. La cinta va siempre DEBAJO de la ropa.
-No usamos piernas de mujeres mayores (por eso los videos 3 y 9 de la guía quedaron afuera).
+
 
 **Segmentación sugerida:** mujeres de 35 a 50 años, Argentina. Intereses: maternidad, cuidado personal, moda. Comportamiento: madres con hijos.
 
@@ -22,12 +22,12 @@ Envío gratis a domicilio desde 2 sobres 🚚
 | Archivo | Video (número de la guía) | Texto |
 |---|---|---|
 | M_V1_jean-de-siempre.mp4 | 14 · remera verde y jean | Tu jean de siempre, más cómodo / La cinta va debajo y la panza se ve más lisa |
-| M_V2_volve-a-usar.mp4 | 8 · top negro (sin la placa de Liftea) | Volvé a usar lo que te gusta / Debajo de la ropa, la panza se ve más lisa |
+| M_V2_abrocha-tu-jean.mp4 | 15 · remera y jean negros (video nuevo) | Abrochá tu jean, sin faja / La cinta va debajo y no se nota |
 | M_V3_tu-salida.mp4 | 13 · short verde | Para tu salida, sin faja / La pegás, te vestís y listo |
 | M_V4_cena-con-amigas.mp4 | 12 · conjunto violeta | Para la cena con amigas / Panza más lisa debajo de la ropa |
 | M_V5_sin-tratamientos.mp4 | 5 · top negro del baño | Sin tratamientos, sin faja que apriete / Una cinta que va debajo de la ropa |
 | M_V6_remera-favorita.mp4 | 1 · remera rosa | Tu remera favorita, sin dudar / Panza más lisa debajo de la ropa |
-| M_V7_pantalon-blanco.mp4 | 11 · musculosa fucsia | Pantalón blanco, sin dudar / Piernas y glúteos más lisos debajo |
+| M_V7_volve-a-usar-pollera.mp4 | 9 · short gris, piernas | Volvé a usar pollera / Debajo, piernas más lisas |
 | M_V8_vestido-para-el-cumple.mp4 | 4 · short negro | Vestido para el cumple, sin dudar / Debajo, piernas más lisas |
 | M_V9_chau-esconder-brazos.mp4 | 10 · señora de anteojos, brazos | Chau a esconder los brazos / Más lisos debajo de la manga |
 
@@ -49,12 +49,12 @@ Ojo: Meta puede restringir anuncios con antes y después del cuerpo. Si pasa, ca
 Cada video suena de corrido hasta el final de la placa de Aurum. Lovefool desde el seg. 40, Crazy In Love desde el seg. 1, Like A Prayer desde el seg. 35.
 
 - M_V1_jean-de-siempre.mp4 → Crazy In Love
-- M_V2_volve-a-usar.mp4 → Lovefool
+- M_V2_abrocha-tu-jean.mp4 → Lovefool
 - M_V3_tu-salida.mp4 → Like A Prayer
 - M_V4_cena-con-amigas.mp4 → Crazy In Love
 - M_V5_sin-tratamientos.mp4 → Crazy In Love
 - M_V6_remera-favorita.mp4 → Lovefool
-- M_V7_pantalon-blanco.mp4 → Like A Prayer
+- M_V7_volve-a-usar-pollera.mp4 → Like A Prayer
 - M_V8_vestido-para-el-cumple.mp4 → Lovefool
 - M_V9_chau-esconder-brazos.mp4 → Like A Prayer
 
