@@ -44,3 +44,19 @@ Envío gratis a domicilio desde 2 sobres 🚚
 6. Envío gratis a domicilio desde 2 sobres
 
 Ojo: Meta puede restringir anuncios con antes y después del cuerpo. Si pasa, cambiamos esas imágenes.
+
+## Canciones
+Cada video suena de corrido hasta el final de la placa de Aurum. Lovefool desde el seg. 40, Crazy In Love desde el seg. 1, Like A Prayer desde el seg. 35.
+
+- E_V1_vestido-de-navidad.mp4 → Crazy In Love
+- E_V2_sin-faja-que-apriete.mp4 → Like A Prayer
+- E_V3_vestido-de-fiesta.mp4 → Crazy In Love
+- E_V4_casamiento.mp4 → Crazy In Love
+- E_V5_ano-nuevo.mp4 → Lovefool
+- E_V6_brinda-tranquila.mp4 → Like A Prayer
+- E_V7_vestido-guardado.mp4 → Like A Prayer
+- E_V8_vestido-corto.mp4 → Lovefool
+- E_V9_mangas.mp4 → Lovefool
+- E_V10_fotos-de-la-fiesta.mp4 → Lovefool
+
+**Ojo:** son temas con derechos de autor. Para publicaciones normales, Instagram puede silenciarlas; para anuncios pagos, Meta casi seguro las silencia o rechaza. Para pautar conviene una versión con música libre.
