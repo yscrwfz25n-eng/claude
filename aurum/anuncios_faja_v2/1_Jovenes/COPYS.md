@@ -32,13 +32,12 @@ Envío gratis a domicilio desde 2 sobres 🚚
 - J_F1_va-en-tu-cartera: Va en tu cartera, para el finde.
 - J_F2_short-y-pollera: Short y pollera sin pensarlo (antes y después de piernas).
 
-## Carrusel (6 tarjetas)
-1. Panza más lisa al instante (antes y después de costado)
-2. Piernas y glúteos más lisos
-3. La pegás levantando la piel
-4. Lista en 30 segundos
-5. Debajo del short, no se nota (imagen hecha con IA)
-6. Envío gratis a domicilio desde 2 sobres
+## Carrusel (5 tarjetas, en secuencia)
+1. Antes de la cinta: así está la panza (de costado)
+2. La pegás levantando la piel
+3. Después, de costado: la panza se ve más lisa al instante
+4. Y de frente: debajo del vestido ajustado, no se nota
+5. Envío gratis a domicilio desde 2 sobres
 
 Ojo: Meta puede restringir anuncios con antes y después del cuerpo. Si pasa, cambiamos esas imágenes.
 
