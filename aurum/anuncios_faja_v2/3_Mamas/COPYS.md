@@ -28,7 +28,7 @@ Envío gratis a domicilio desde 2 sobres 🚚
 | M_V5_sin-tratamientos.mp4 | 5 · top negro del baño | Sin tratamientos, sin faja que apriete / Una cinta que va debajo de la ropa |
 | M_V6_remera-favorita.mp4 | 1 · remera rosa | Tu remera favorita, sin dudar / Panza más lisa debajo de la ropa |
 | M_V7_pantalon-blanco.mp4 | 11 · musculosa fucsia | Pantalón blanco, sin dudar / Piernas y glúteos más lisos debajo |
-| M_V8_vestido-para-el-cumple.mp4 | 4 · short negro (tomas reordenadas) | Vestido para el cumple, sin dudar / Debajo, piernas más lisas |
+| M_V8_vestido-para-el-cumple.mp4 | 4 · short negro | Vestido para el cumple, sin dudar / Debajo, piernas más lisas |
 | M_V9_chau-esconder-brazos.mp4 | 10 · señora de anteojos, brazos | Chau a esconder los brazos / Más lisos debajo de la manga |
 
 ## Fotos (cada una en _feed 4:5 y _historia 9:16)

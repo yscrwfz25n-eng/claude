@@ -25,7 +25,7 @@ Envío gratis a domicilio desde 2 sobres 🚚
 | J_V3_sin-faja-que-apriete.mp4 | 13 · short verde | ¿Odiás cómo aprieta la faja? / Probá la cinta que va debajo de la ropa |
 | J_V4_jean-tiro-alto.mp4 | 5 · top negro del baño | Jean tiro alto y a bailar / La panza más lisa, sin faja |
 | J_V5_remera-escotada.mp4 | 6 · conjunto verde | Remera escotada y jean al cuerpo / Panza más lisa debajo, sin faja |
-| J_V6_short-y-pollera.mp4 | 4 · short negro (tomas reordenadas) | Short y pollera sin pensarlo / Debajo, piernas más lisas |
+| J_V6_short-y-pollera.mp4 | 4 · short negro | Short y pollera sin pensarlo / Debajo, piernas más lisas |
 | J_V7_manga-larga.mp4 | 7 · rubia, brazos | Manga larga al cuerpo, sin dudar / Brazos más lisos debajo de la manga |
 
 ## Fotos (cada una en _feed 4:5 y _historia 9:16)
