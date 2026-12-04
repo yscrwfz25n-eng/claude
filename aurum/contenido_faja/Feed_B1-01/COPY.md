@@ -1,7 +1,9 @@
-# Publicación feed · "La faja que no se ve"
+# Publicación feed · "Te cuento un secreto"
 
 **Video:** `aurum/anuncios_duena/videos/AURUM-Faja-Duena-B1-01.mp4` (el que arranca en blanco y negro, tal cual está)
-**Portada:** `Portada_B1-01.jpg` (1080×1920). Al subir el reel: Editar portada → Agregar desde la galería. El texto queda dentro del recorte que muestra la grilla del perfil.
+**Portada:** "Te cuento un secreto".
+- `Portada_feed_3x4.jpg` (1080×1440): es como se ve en la grilla del perfil.
+- `Portada_reel_9x16.jpg` (1080×1920): la misma portada con borde bordó arriba y abajo. Subí esta al reel (Editar portada → Agregar desde la galería); en la grilla se ve exactamente la 3:4.
 
 **Texto**
 ```
