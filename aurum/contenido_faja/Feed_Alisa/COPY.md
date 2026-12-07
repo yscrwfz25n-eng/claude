@@ -1,6 +1,6 @@
 # Publicación feed · "Alisa al instante y no se ve"
 
-Video 4:5 (1080×1350), 12,7 s, marco bordó. Video del Drive (cinta en la panza, calza gris) con su audio original.
+Video 4:5 (1080×1350) y versión 9:16 (1080×1920, para reel), 12,7 s, marco bordó. Video del Drive (cinta en la panza, calza gris) con su audio original.
 Música: si querés, al subirlo agregá Lovefool desde la biblioteca de Instagram y bajá el audio original.
 
 **Texto**
