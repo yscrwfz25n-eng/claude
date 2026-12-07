@@ -12,3 +12,7 @@ Para Navidad, Año Nuevo, Casamientos, etc. 🎄
 🚚 Envío gratis a sucursal
 Link en la bio 🤍
 ```
+
+**Portada:** "Alisa al instante y no se ve" con la foto del Drive del paquete abriéndose.
+- `Portada_feed_3x4.jpg`: cómo se ve en la grilla.
+- `Portada_reel_9x16.jpg`: la que subís en Editar portada → Agregar desde la galería.
