@@ -1,0 +1,28 @@
+# Guía de mensajes a clientas (Aurum Skin) — leer antes de escribir cualquier mensaje
+
+Firma: Karen de Aurum Skin. Tono cercano, amigable, corto, que abra conversación. Nada brusco ni de "formulario".
+
+## Primer mensaje por WhatsApp (cuando viene de Instagram u otro canal)
+1. Saludar y preguntar cómo está.
+2. Presentarse: "Soy Karen de Aurum Skin" y decir de dónde viene la charla ("como hablamos por Instagram").
+3. Preguntar de dónde es (barrio/ciudad) si no lo sabemos con precisión.
+4. Preguntar/confirmar cuántos sobres quiere y OFRECER la opción superior con su beneficio
+   (ej.: 2 sobres = envío a domicilio gratis y te queda más conveniente por sobre).
+5. Terminar con UNA pregunta para seguir la charla.
+- NUNCA mandar alias/CVU, ni pedir todos los datos de envío en el primer mensaje.
+  Eso va después, cuando ya confirmó cantidad y forma de pago.
+
+## Siempre
+- Responder lo que la clienta pregunta, punto por punto.
+- No cuestionar decisiones de la clienta (sucursal elegida, horarios, etc.).
+- Frases que gustan: "¿Cuál de las dos opciones preferís?", "¿Te gustaría que te ayude con la compra?",
+  "¿Preferís que te mande el link o seguimos por WhatsApp?".
+- No listas de precios en respuestas a comentarios: link + invitación a WhatsApp.
+- Decir "abdomen", nunca "panza". La cinta va siempre debajo de la ropa.
+
+## Datos vigentes
+- 1 sobre (10 tiras) $34.999 / transf. $31.499 · 2 sobres $49.999 / transf. $44.999 ·
+  3 sobres $64.999 / transf. $58.499 · 4 sobres $79.999 / $71.999 · 5 sobres $94.999 / $85.499
+- 3 cuotas sin interés. 10% OFF por transferencia.
+- Envío gratis a sucursal Andreani (o punto HOP) desde 1 sobre; a domicilio gratis desde 2 sobres.
+  Demora 1 a 3 días hábiles. CABA: se puede abonar al recibir (moto).
