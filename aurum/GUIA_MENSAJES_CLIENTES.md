@@ -27,3 +27,9 @@ Firma: Karen de Aurum Skin. Tono cercano, amigable, corto, que abra conversació
 - 3 cuotas sin interés. 10% OFF por transferencia.
 - Envío gratis a sucursal Andreani (o punto HOP) desde 1 sobre; a domicilio gratis desde 2 sobres.
   Demora 1 a 3 días hábiles. CABA: se puede abonar al recibir (moto).
+
+## Recuperar una venta (clienta que no completó)
+- Estructura: "Hola, ¿cómo estás?" → "Te escribo por si seguís interesada en nuestra faja" →
+  un poco de info del producto (beneficios) → descuentos/facilidades (10% OFF transferencia, 3 cuotas,
+  envío gratis) → cierre suave invitando a seguir ("si querés te ayudo con la compra").
+- Nada de "te tengo listo el link" de entrada ni apurar.
