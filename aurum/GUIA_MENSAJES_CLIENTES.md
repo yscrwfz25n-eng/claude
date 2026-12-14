@@ -5,12 +5,13 @@ Firma: Karen de Aurum Skin. Tono cercano, amigable, corto, que abra conversació
 ## Primer mensaje por WhatsApp (cuando viene de Instagram u otro canal)
 1. Saludar y preguntar cómo está.
 2. Presentarse: "Soy Karen de Aurum Skin" y decir de dónde viene la charla ("como hablamos por Instagram").
-3. Preguntar de dónde es (barrio/ciudad) si no lo sabemos con precisión.
-4. Preguntar/confirmar cuántos sobres quiere y OFRECER la opción superior con su beneficio
-   (ej.: 2 sobres = envío a domicilio gratis y te queda más conveniente por sobre).
-5. Terminar con UNA pregunta para seguir la charla.
-- NUNCA mandar alias/CVU, ni pedir todos los datos de envío en el primer mensaje.
-  Eso va después, cuando ya confirmó cantidad y forma de pago.
+3. Ser cálida: agradecer, mostrar entusiasmo porque la va a probar.
+4. Preguntar de dónde es. Terminar con esa pregunta.
+- El PRIMER mensaje es solo para generar confianza y cercanía: NADA de venta,
+  ni precios, ni ofertas, ni alias/CVU, ni pedir datos de envío.
+- Recién en los mensajes siguientes: confirmar cuántos sobres y ofrecer la opción superior
+  con su beneficio (ej.: 2 sobres = envío a domicilio gratis), luego forma de pago,
+  y al final datos de pago y de envío.
 
 ## Siempre
 - Responder lo que la clienta pregunta, punto por punto.
