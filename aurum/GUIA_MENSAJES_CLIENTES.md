@@ -33,3 +33,8 @@ Firma: Karen de Aurum Skin. Tono cercano, amigable, corto, que abra conversació
   un poco de info del producto (beneficios) → descuentos/facilidades (10% OFF transferencia, 3 cuotas,
   envío gratis) → cierre suave invitando a seguir ("si querés te ayudo con la compra").
 - Nada de "te tengo listo el link" de entrada ni apurar.
+
+## Coordinar pago (compró por transferencia y no pagó)
+- Primero saludar, presentarse, agradecer la compra y generar cercanía.
+- El pago se menciona suave y al final ("cuando te quede cómodo…"), sin apurar con horarios de despacho
+  ni ofrecer el alias de entrada.
