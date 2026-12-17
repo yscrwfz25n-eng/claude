@@ -38,3 +38,6 @@ Firma: Karen de Aurum Skin. Tono cercano, amigable, corto, que abra conversació
 - Primero saludar, presentarse, agradecer la compra y generar cercanía.
 - El pago se menciona suave y al final ("cuando te quede cómodo…"), sin apurar con horarios de despacho
   ni ofrecer el alias de entrada.
+
+## Datos de transferencia (vigentes)
+- Alias: anfuso.dolarapp — Titular: Azul Micaela Anfuso (no poner "Mercado Pago").
