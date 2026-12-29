@@ -35,6 +35,7 @@ sobre ELLA o el producto ("¿Ya la conocías?", "¿Querés que te mande un video
   precios ni las formas de pago. Entusiasmo + beneficios (alisa, estiliza, invisible, 10 tiras que rinden
   muchas salidas) + una pregunta suave (video, si ya la conoce). Cuántos sobres, precios y formas de
   pago recién cuando ella lo pida.
+- NO arrancar con "perdón la demora" salvo que de verdad se tardó mucho en responder.
 - No apurar a la clienta con el pago o el comprobante ("si me lo mandás antes...", fechas límite).
 - No preguntar "¿para qué zona la usás?".
 - Envíos: ahora por Correo Argentino (sucursal de Correo, no punto HOP).
